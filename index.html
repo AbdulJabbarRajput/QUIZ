@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>General Knowledge Quiz - Google Forms Style</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="form-container">
+        <!-- Form Header Card -->
+        <div class="form-card header-card">
+            <div class="top-accent"></div>
+            <h1>General Knowledge Quiz</h1>
+            <p>Please answer all questions carefully. Your progress will be recorded.</p>
+            <hr>
+            <p class="required-text">* Indicates required question</p>
+        </div>
+
+        <form id="quizForm">
+            <!-- Question 1: Text Input -->
+            <div class="form-card">
+                <label class="question-label">What is your full name? <span class="required">*</span></label>
+                <input type="text" class="text-input" placeholder="Your answer" required>
+            </div>
+
+            <!-- Question 2: Multiple Choice (Radio) -->
+            <div class="form-card">
+                <label class="question-label">Which planet is known as the Red Planet? <span class="required">*</span></label>
+                <div class="option">
+                    <input type="radio" name="planet" id="earth" value="earth" required>
+                    <label for="earth">Earth</label>
+                </div>
+                <div class="option">
+                    <input type="radio" name="planet" id="mars" value="mars">
+                    <label for="mars">Mars</label>
+                </div>
+                <div class="option">
+                    <input type="radio" name="planet" id="jupiter" value="jupiter">
+                    <label for="jupiter">Jupiter</label>
+                </div>
+            </div>
+
+            <!-- Question 3: Checkboxes -->
+            <div class="form-card">
+                <label class="question-label">Which of the following are Programming Languages? <span class="required">*</span></label>
+                <div class="option">
+                    <input type="checkbox" id="html" value="html">
+                    <label for="html">HTML</label>
+                </div>
+                <div class="option">
+                    <input type="checkbox" id="python" value="python">
+                    <label for="python">Python</label>
+                </div>
+                <div class="option">
+                    <input type="checkbox" id="java" value="java">
+                    <label for="java">Java</label>
+                </div>
+            </div>
+
+            <!-- Question 4: Dropdown -->
+            <div class="form-card">
+                <label class="question-label">Select your current Continent:</label>
+                <select class="dropdown-input">
+                    <option value="" disabled selected>Choose</option>
+                    <option value="asia">Asia</option>
+                    <option value="europe">Europe</option>
+                    <option value="africa">Africa</option>
+                    <option value="america">North/South America</option>
+                </select>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="footer-actions">
+                <button type="submit" class="submit-btn">Submit</button>
+                <button type="reset" class="clear-btn">Clear form</button>
+            </div>
+        </form>
+
+        <div class="form-footer">
+            <p>Never submit passwords through Google Forms.</p>
+        </div>
+    </div>
+
+</body>
+</html>
